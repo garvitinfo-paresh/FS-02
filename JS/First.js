@@ -544,18 +544,75 @@
 
 // ----------------------------
 
-function doSquare(x)
-{
-    return x*x;
-}
-function doCube(y)
-{
-    return y*y*y;
-}
+// function doSquare(x)
+// {
+//     return x*x;
+// }
+// function doCube(y)
+// {
+//     return y*y*y;
+// }
 
-function myFunc(a,b){
-    return a+b;
-}
+// function myFunc(a,b){
+//     return a+b;
+// }
 
-// console.log( myFunc(doSquare(2),doCube(3)))
-console.log( myFunc(doSquare,doCube))
+// // console.log( myFunc(doSquare(2),doCube(3)))
+// console.log( myFunc(doSquare,doCube))
+
+// ----------------------------
+// 30-11-2026
+// ----------------------------
+
+
+// console.log(()=>{}) //[Function (anonymous)]
+
+// function myFunc(arg){
+//     // console.log(arg())
+//     return arg;
+// }
+
+// // myFunc(()=>{return "Hello"})
+// console.log( myFunc(()=>{return "Hello"})())
+
+
+
+// console.log("start")
+// function myFunc1(arg)
+// {
+//     console.log("inside myFunc1...")
+//     // console.log(typeof arg);
+//     return arg;
+// }
+// function myFunc(arg)
+// {
+//     console.log("inside myFunc...")
+//     return myFunc1(arg)
+// }
+// console.log("Call : ")
+// console.log( myFunc(() => {return "Hello"})()) // function as an argument
+// console.log("end")
+// myFunc("hello") // function as an argument
+
+// function myFunc2(arg2)
+// {
+//       return arg2();
+// }
+// function myFunc(arg)
+// {
+//       // console.log(arg());
+//       return arg;
+// }
+// myFunc(() => {})
+// console.log(myFunc2(myFunc(() => {return "Hello, I am anonymous function"})))
+
+
+function func1(arg)
+{
+      return arg;
+}
+function func(arg)
+{
+      return func1(arg);
+}
+console.log(func(()=>{return "hello"})())
