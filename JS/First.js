@@ -607,12 +607,118 @@
 // console.log(myFunc2(myFunc(() => {return "Hello, I am anonymous function"})))
 
 
-function func1(arg)
-{
-      return arg;
-}
-function func(arg)
-{
-      return func1(arg);
-}
-console.log(func(()=>{return "hello"})())
+// function func1(arg)
+// {
+//       return arg;
+// }
+// function func(arg)
+// {
+//       return func1(arg);
+// }
+// console.log(func(()=>{return "hello"})())
+
+//---------------
+//  02-12-2026
+//---------------
+// arrow function
+
+// function fun_one()
+// {
+//       return "Function-one"
+
+// }
+// console.log(fun_one())
+
+// let  fun_one = ()=>{
+//       return "Function-one"
+// }
+// console.log(fun_one())
+
+// let doSquare = x => x*x
+// console.log(doSquare(5));
+
+// let doSum=(x,y) => x+y
+// console.log(doSum(10,20));
+
+// -------------
+
+// let fun_one=()=>{
+//       return ()=>{
+//             return ()=>{
+//                   return "Hello"
+//             }
+//       }
+// }
+// console.log(fun_one()()())
+
+// fun_one -> [Function: fun_one] 
+// fun_one() -> [Function: fun_one] - called -> return ano. function 
+
+// ------------------
+
+// let fun_one=(arg1,arg2,arg3)=>{
+      //       console.log(arg1(),arg2(),arg3())
+      // }
+// fun_one(
+//       ()=>"hello_1",
+//       ()=>"hello_2",
+//       ()=>"hello_3"
+// )
+
+// default parameter function
+// ------------------
+
+// function funcOne(arg1,arg2,arg3="pram3")
+// {
+//     console.log(arg1,arg2,arg3)
+// }
+// funcOne("ReactJS","Node JS","MongoDB");
+// funcOne("ReactJS","Node JS");
+// funcOne();
+// funcOne("tests","newtest");
+// funcOne(null);
+// funcOne("",'',"");
+
+// rest parameter function
+// ------------------
+// es6
+// hold/store more than one value in single argument
+// ... called spread opertor
+// * only one spread operatoe can use per function  
+// * A rest parameter must be last in a parameter list.
+
+// function fun_one(arg1,...arg)
+// {
+//       console.log(arg1,arg)
+// }
+// fun_one("hello_1","hello_2","hello_3")
+// fun_one("hello_1")
+// fun_one("hello_1")
+// fun_one("one",2,3.0,4,5,6)
+// fun_one("one",2,3.0,4,5,6)
+
+// function fun_one(...arg,arg1)
+// {
+//       console.log(arg1,arg)
+// }
+// fun_one("hello_1","hello_2","hello_3")
+
+// function fun_one(...arg,...arg1)
+// {
+//       console.log(arg1,arg)
+// }
+// fun_one("hello_1","hello_2","hello_3")
+
+
+// IIFE - Immediate Invocable  function expression
+// ------------------
+// ES 9 
+// 
+
+// ((arg1,arg2)=>{
+//       console.log(arg1,arg2)
+// })("hello1")
+
+// ((arg1,arg2)=>{
+//       console.log(arg1,arg2)
+// })(()=>{})
