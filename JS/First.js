@@ -7,7 +7,6 @@
 // console.log("4.Hello")
 // console.log("5.Hello")
 
-
 // console.log(1+3)
 // console.log(0.1 + 0.3)
 // console.log(10%3)
@@ -30,9 +29,9 @@
 // console.log('10' * '10')
 // console.log('10' / '10')
 
-// console.log(typeof('10'))  //true - false 
-// console.log(typeof('true'))  //true - false 
-// console.log('true'+10)  //true - false 
+// console.log(typeof('10'))  //true - false
+// console.log(typeof('true'))  //true - false
+// console.log('true'+10)  //true - false
 // console.log('true'-10)
 // console.log('true'*10)
 // console.log('true'/10) //NaN - Not a Number
@@ -48,7 +47,7 @@
 
 // variable  - is an identifier that can store information
 // -- variable is identifier
-//  identifier is not variable 
+//  identifier is not variable
 
 // int a;
 // int a = 10 ;
@@ -59,7 +58,6 @@
 // var y =10;
 // var z =20;
 
-
 // console.log(y+z);
 // x=y+z;
 // console.log(x);
@@ -67,16 +65,15 @@
 
 // console.log(y+z);
 
-// String in JS 
+// String in JS
 
-// using  singlequote '' 
+// using  singlequote ''
 // using  doublequote ""
-// using  backtick `` -> use in paragraph - Template literal 
-
+// using  backtick `` -> use in paragraph - Template literal
 
 // var str1 = "hello, we `are learning` JS,                  'JS is an amzing language' for development."
-// var str2 = `hello, we are "learning" JS, 
-// 'JS is an amzing language' 
+// var str2 = `hello, we are "learning" JS,
+// 'JS is an amzing language'
 // for development.`
 // console.log(str1)
 // console.log(str2)
@@ -87,7 +84,7 @@
 
 // var x;
 // console.log(x) //undefined
- 
+
 // ----------- Data Type -----------
 
 // console.log(typeof "Hello")          // String
@@ -103,7 +100,6 @@
 // console.log(typeof 100373289478957437528534752938724)                  //number
 // console.log(typeof 100373289478957437528534752938724n)                  //bigint
 
-
 // 'var' , 'let', 'const
 
 // var x=10;
@@ -112,7 +108,7 @@
 //     console.log(x)
 // }
 // console.log(x)
-// 
+//
 // let x=10;
 // {
 //     let x=20;
@@ -139,7 +135,7 @@
 // x=10
 
 // console.log(x)
-// let  x; 
+// let  x;
 // x=10 // Cannot access 'x' before initialization
 
 // ------------------
@@ -151,16 +147,16 @@
 // console.log(X_CONST)
 
 // ------------------------
-// null, NaN, undefined 
+// null, NaN, undefined
 
 // let x = 10;
 // let y = '10';
 // console.log(x==y)
 // console.log(x===y)
 
-// console.log(typeof undefined) // 
-// console.log(typeof null)      // empty 
-// console.log(typeof NaN)       // 
+// console.log(typeof undefined) //
+// console.log(typeof null)      // empty
+// console.log(typeof NaN)       //
 
 // console.log(undefined ==undefined) //t
 // console.log(undefined ===undefined) //t
@@ -169,7 +165,7 @@
 // console.log(undefined === null) //f
 
 // console.log(undefined ==  NaN)   //f
-// console.log(undefined === NaN)   //f 
+// console.log(undefined === NaN)   //f
 
 // console.log(null == null)   //t
 // console.log(null === null)  //t
@@ -180,16 +176,14 @@
 // console.log(NaN == NaN)     //f
 // console.log(NaN  === NaN)   //f
 
-
 // ----------
 // 23-11-2026
 // ----------
 
 // Array - The Array object, as with arrays in other programming languages, enables storing a collection of multiple items under a single variable name.
 
-// [] 
+// []
 // index start from 0
-
 
 // let arr  = [];
 
@@ -211,8 +205,8 @@
 // console.log(arr1.length)
 
 // console.log(arr1[9])
-// arr1[9] = 100 
-// arr1[90] = 1000 
+// arr1[9] = 100
+// arr1[90] = 1000
 
 // arr1[7] = undefined;
 // console.log(arr1)
@@ -227,7 +221,7 @@
 // console.log(arr1)
 // console.log(arr1.length)
 
-// 
+//
 // let arr1 = [];
 
 // for(let i=0;i<10;i++)
@@ -245,7 +239,6 @@
 // insert ->    push()  insert - Rear     unshift() insert - Front
 
 // delete ->    pop()       shift()
-
 
 // let arr1  = [30,40,50,60,70];
 
@@ -277,7 +270,6 @@
 // delete - property
 // -------
 
-
 // let arr1  = [30,40,50,60,70];
 // console.log(arr1)
 // console.log(arr1.length)
@@ -290,9 +282,8 @@
 
 //delete never realese memory of deleted element
 
-
 // ------------------
-// IMP - 24-11-2026 
+// IMP - 24-11-2026
 // ------------------
 
 // let arr1 = [100]
@@ -304,33 +295,29 @@
 
 // console.log(false == " ")
 // console.log([] == " ") //object empty - null
-// console.log(0 == " ") 
-// console.log([] == 0 ) 
+// console.log(0 == " ")
+// console.log([] == 0 )
 // console.log([] == false )
 
-
-// console.log( 0 == "0" ) 
+// console.log( 0 == "0" )
 // console.log([] == 0 )
 
 // console.log([] == "0" )
-
 
 // ---------------------
 
 // let arr1 = [0];
 
 // console.log(arr1[0] == " ")
-// console.log(0 == " ") 
+// console.log(0 == " ")
 
 // console.log(arr1[0] === " ")
 // console.log(arr1[0] === " ")
-
 
 // ----------------------------------------
 // splice
 // ----------------------------------------
 // The splice() method of Array instances changes the contents of an array by removing or replacing existing elements and/or adding new elements in place.
-
 
 // splice(start)
 // splice(start, deleteCount)
@@ -365,18 +352,15 @@
 // console.log(arr2);
 // ---------------------
 
-
 // ----------------------------------------
 // slice
 // ----------------------------------------
 
 // The slice() method of Array instances returns a shallow copy of a portion of an array into a new array object selected from start to end (end not included) where start and end represent the index of items in that array. The original array will not be modified.
 
-
 // slice()
 // slice(start)
 // slice(start, end)
-
 
 // let arr = [10,  20,  30,  40,  50,  60,  70,  80,  90,  100];
 
@@ -388,14 +372,13 @@
 // let arr1 = [...arr];
 // let arr2 = [...arr];
 
-// let arr1 = arr.slice() 
-// let arr2 = arr.slice() 
+// let arr1 = arr.slice()
+// let arr2 = arr.slice()
 
 // console.log(`--------Befor-----------`)
 // console.log(`OGArray : ${arr}`)
 // console.log(`Array 1 : ${arr1}`)
 // console.log(`Array 2 : ${arr2}`)
-
 
 // arr1.pop();
 // arr1.pop();
@@ -407,8 +390,6 @@
 // console.log(`OGArray : ${arr}`)
 // console.log(`Array 1 : ${arr1}`)
 // console.log(`Array 2 : ${arr2}`)
-
-
 
 // let arr = [10,  20,  30,  40,  50,  60,  70,  80,  90,  100];
 
@@ -425,12 +406,12 @@
 // function
 // ------------------
 
-// bussiness logic 
+// bussiness logic
 // from ES 13 there are following type of functions
 
 // 1) named function
-// 2) anonymous function
-// 3) rest parameter in function
+// 2) *anonymous function (arrow function)
+// 3) *rest parameter in function
 // 4) default parameter  in function
 // 5) optional parameter  in function
 // --- adv.
@@ -449,8 +430,8 @@
 
 // function fun-name(arg1,arg2,arg3,...,argn)
 // {
-    //  business logic
-    //  return 
+//  business logic
+//  return
 // }
 
 // function calling
@@ -481,12 +462,11 @@
 // console.log(myFunc())
 // console.log("4")
 
-
 // simple interest
 // palindrom number
 // total  1 to 10
 // string reverse
-// armstrong no. 
+// armstrong no.
 
 // --------------
 // 27-11-2026
@@ -564,7 +544,6 @@
 // 30-11-2026
 // ----------------------------
 
-
 // console.log(()=>{}) //[Function (anonymous)]
 
 // function myFunc(arg){
@@ -574,8 +553,6 @@
 
 // // myFunc(()=>{return "Hello"})
 // console.log( myFunc(()=>{return "Hello"})())
-
-
 
 // console.log("start")
 // function myFunc1(arg)
@@ -605,7 +582,6 @@
 // }
 // myFunc(() => {})
 // console.log(myFunc2(myFunc(() => {return "Hello, I am anonymous function"})))
-
 
 // function func1(arg)
 // {
@@ -651,14 +627,14 @@
 // }
 // console.log(fun_one()()())
 
-// fun_one -> [Function: fun_one] 
-// fun_one() -> [Function: fun_one] - called -> return ano. function 
+// fun_one -> [Function: fun_one]
+// fun_one() -> [Function: fun_one] - called -> return ano. function
 
 // ------------------
 
 // let fun_one=(arg1,arg2,arg3)=>{
-      //       console.log(arg1(),arg2(),arg3())
-      // }
+//       console.log(arg1(),arg2(),arg3())
+// }
 // fun_one(
 //       ()=>"hello_1",
 //       ()=>"hello_2",
@@ -684,7 +660,7 @@
 // es6
 // hold/store more than one value in single argument
 // ... called spread opertor
-// * only one spread operatoe can use per function  
+// * only one spread operatoe can use per function
 // * A rest parameter must be last in a parameter list.
 
 // function fun_one(arg1,...arg)
@@ -709,11 +685,10 @@
 // }
 // fun_one("hello_1","hello_2","hello_3")
 
-
 // IIFE - Immediate Invocable  function expression
 // ------------------
-// ES 9 
-// 
+// ES 9
+//
 
 // ((arg1,arg2)=>{
 //       console.log(arg1,arg2)
@@ -722,3 +697,76 @@
 // ((arg1,arg2)=>{
 //       console.log(arg1,arg2)
 // })(()=>{})
+
+// 03-12-2026
+
+// A callback function is a function passed as an argument into another function, which then invokes it inside its body to complete a task or action
+
+// Synchronous Code Example
+// -----------------------------
+// console.log(" I ");
+
+// console.log(" eat ");
+
+// console.log(" Ice Cream ");
+
+// Asynchronous Code Example
+// console.log("I");
+
+// // This will be shown after 2 seconds
+
+// setTimeout(()=>{
+//   console.log("eat");
+// },2000)
+
+// console.log("Ice Cream")
+// -----------
+
+let stocks = {
+  Fruits: ["strawberry", "grapes", "banana", "apple"],
+  liquid: ["water", "ice"],
+  holder: ["cone", "cup", "stick"],
+  toppings: ["chocolate", "peanuts"],
+};
+
+// let order = (call_production) =>{
+//     console.log("Order placed. Please call production")
+//     call_production();
+// };
+
+// let production = () =>{
+//     console.log("Production has started")
+// };
+
+// order(production);
+
+let order = (fruit_name, call_production) => {
+  setTimeout(function () {
+    console.log(`${stocks.Fruits[fruit_name]} was selected`);
+    call_production();
+  }, 2000);
+};
+let production = () => {
+  setTimeout(() => {
+    console.log("production has started");
+    setTimeout(() => {
+      console.log("Fruits chopped...");
+      setTimeout(() => {
+        console.log("Add Water and ICE...");
+        setTimeout(() => {
+          console.log("Start the machine");
+          setTimeout(() => {
+            console.log(`Ice cream placed on ${stocks.holder[1]}`);
+            setTimeout(() => {
+              console.log(`${stocks.toppings[0]} as toppings`);
+              setTimeout(() => {
+                console.log("Enjoy!.. ICE - Creame");
+              }, 1000);
+            }, 1000);
+          }, 2000);
+        }, 1000);
+      }, 1000);
+    }, 2000);
+  }, 0);
+};
+order(0, production);
