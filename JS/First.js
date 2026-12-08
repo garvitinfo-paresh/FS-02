@@ -845,3 +845,69 @@ let stocks = {
 // .finally(()=>{
 //   console.log("end of day")
 // })
+
+
+
+
+// let prom = new Promise((resolve, reject) => {
+//   let num= 10 + 100;
+//   if (num === 20) {
+//     resolve("This resolve should come in the then block");
+//   } else {
+//     reject("This reject should come in the catch block");
+//   }
+// });
+
+// prom
+//   .then((msg) => console.log("then block -->", msg))
+//   .catch((msg) => console.log("catch block -->", msg));
+
+
+// async function test()
+// {
+//   return "myPromise";
+// }
+// // console.log(test())
+// test().then
+
+// function myTest()
+// {
+//   return new Promise((resolve)=>{
+//     setTimeout(()=>{
+//       resolve("mytest func. promise resolve")
+//     },1000)
+//   })
+// }
+// async function test()
+// {
+//   console.log("start...")
+//   let newTets = await myTest()
+//   console.log(newTets)
+// }
+// // console.log(test())
+// test()
+
+
+
+
+
+
+// async function kitchen(){
+//    try{
+
+// // time taken to perform this 1 task
+//      await time(2000)
+//      console.log(`${stocks.Fruits[0]} was selected`)
+//    }
+
+//    catch(error){
+//      console.log("Customer left", error)
+//    }
+
+//    finally{
+//       console.log("Day ended, shop closed")
+//     }
+// }
+
+// // Trigger
+// kitchen();
