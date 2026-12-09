@@ -911,3 +911,107 @@ let stocks = {
 
 // // Trigger
 // kitchen();
+
+// 09-12-2026
+
+
+// let is_shop_open = true;
+// function time(ms) {
+//    return new Promise( (resolve, reject) => {
+//       if(is_shop_open){
+//          setTimeout(resolve,ms);
+//       }
+//       else{
+//          reject(console.log("Shop is closed"))
+//       }
+//     });
+// }
+// async function kitchen(){
+//    try{
+//      await time(2000)
+//      console.log(`${stocks.Fruits[0]} was selected`)
+//    }
+//    catch(error){
+//      console.log("Customer left", error)
+//    }
+//    finally{
+//       console.log("Day ended, shop closed")
+//     }
+// }
+// // Trigger
+// kitchen();
+
+// https://www.freecodecamp.org/news/javascript-async-await-tutorial-learn-callbacks-promises-async-await-by-making-icecream/
+
+// for loop
+// for..of , for...in, 
+// forEach
+
+
+//array
+// const array = ["a", "b", "c"];
+// const array = ["a", 10,200.25, "c"];
+
+// for (let element of array) {
+//   console.log(element);
+// }
+
+// const iterable = [10, 20, 30];
+// let total=0;
+// for (let value of iterable) {
+//   total += value;
+// }
+// console.log(total);
+
+// for in
+// The JavaScript for-in loops through the enumerable properties of an object
+
+//object
+// const object = { a: 1, b: 2, c: 3 };
+
+// for (const property in object) {
+//   console.log(`${property}: ${object[property]}`);
+// }
+
+// const obj = { a: 1, b: 2, c: 3 };
+
+// for (const prop in obj) {
+//   console.log(`obj.${prop} = ${obj[prop]}`);
+// }
+
+// const array = { a: 1, b: 2, c: 3 };
+// for (let element of array) {
+//   console.log(element);
+// }
+
+
+// const obj = [10, 20, 30];
+// for (const prop in obj) {
+//   console.log(`obj.${prop} = ${obj[prop]}`);
+// }
+
+
+// let obj = [10,20,30]
+// obj['a'] = 100;
+
+// for (const prop in obj) {
+//   console.log(`obj.${prop} = ${obj[prop]}`);
+// }
+// for (const prop of obj) {
+//   console.log(`${prop}`);
+// }
+
+// ---
+
+// obj.forEach((obj)=>{
+//    console.log(obj)
+// })
+// obj.forEach((element,index)=>{
+//    console.log(`${element} - ${index}`)
+// })
+// obj.forEach((element,index,obj)=>{
+//    console.log(`${element} - ${index} - ${obj}`)
+// })
+
+// console.log(arr.length)
+
