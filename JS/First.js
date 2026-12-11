@@ -722,12 +722,12 @@
 // console.log("Ice Cream")
 // -----------
 
-let stocks = {
-  Fruits: ["strawberry", "grapes", "banana", "apple"],
-  liquid: ["water", "ice"],
-  holder: ["cone", "cup", "stick"],
-  toppings: ["chocolate", "peanuts"],
-};
+// let stocks = {
+//   Fruits: ["strawberry", "grapes", "banana", "apple"],
+//   liquid: ["water", "ice"],
+//   holder: ["cone", "cup", "stick"],
+//   toppings: ["chocolate", "peanuts"],
+// };
 
 // let order = (call_production) =>{
 //     console.log("Order placed. Please call production")
@@ -1015,3 +1015,85 @@ let stocks = {
 
 // console.log(arr.length)
 
+//11-12-2026
+
+// const numbers = [1, 2, 3, 4];
+// let doSquare = (num)=>{
+//   return num*num*num
+// }
+// console.log(doSquare(5))
+
+// let newArr = numbers.map(num=>num*num)
+// let newArr = numbers.map((num)=>doSquare(num))
+// let newArr = numbers.map((num)=>doSquare(num))
+// console.log(newArr)
+
+// const numbers = ["1", "2", "3", "4"];
+// // console.log(numbers)
+// // let newArrStr = numbers.map((num)=>{return parseInt(num)})
+// let newArrStr = ["1", "2", "3", "4"].map((num)=>{return parseInt(num)})
+// console.log(newArrStr)
+
+// const doubled = numbers.map(num => num * 2);
+
+// console.log(doubled); // [2, 4, 6, 8]
+
+// const words = ["spray", "elite", "exuberant", "destruction", "present"];
+
+// const result = words.filter((word) => word.length > 6);
+
+// console.log(result);
+
+// function isBigEnough(value) {
+//   return value >= 10;
+// }
+
+
+// let doSquare = (num)=>{
+//   return num*num*num
+// }
+// // const filtered = [12, 5, 8, 130, 44].filter(isBigEnough);
+// const filtered = [12, 5, 8, 130, 44].filter(doSquare);
+// console.log(filtered)
+
+// const array = [-3, -2, -1, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13];
+
+// function isPrime(n) {
+//   if (n < 2) {
+//     return false;
+//   }
+//   if (n % 2 === 0) {
+//     return n === 2;
+//   }
+//   for (let factor = 3; factor * factor <= n; factor += 2) {
+//     if (n % factor === 0) {
+//       return false;
+//     }
+//   }
+//   return true;
+// }
+
+// console.log(array.filter(isPrime)); // [2, 3, 5, 7, 11, 13]
+
+// const array = [1, 2, 3, 4,5,6,7,8];
+
+// // 0 + 1 + 2 + 3 + 4
+// const initialValue = 0;
+// // const sumWithInitial = array.reduce(
+// //   // (accumulator, currentValue) => {console.log(`acc - ${accumulator} | curr - ${currentValue}`)}
+// //    (accumulator, currentValue) => {accumulator + currentValue},
+// //   initialValue,
+// //   console.log(`acc - ${accumulator} | curr - ${currentValue}`)
+// // );
+// const sumWithInitial = array.reduce(
+//    (accumulator, currentValue) => {
+//    console.log(`acc - ${accumulator} | curr - ${currentValue}`) 
+//     return accumulator + currentValue},
+//   initialValue,
+// );
+
+// console.log(sumWithInitial);
+// // Expected output: 10
+
+
+// call, apply, bind
