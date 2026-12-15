@@ -1096,4 +1096,78 @@
 // // Expected output: 10
 
 
+// 15-12-2026
 // call, apply, bind
+// this  
+
+// const human = {
+//     name:"aarjav",
+//     hobby:"cricket",
+//     work(){
+//        console.log(`hello i am ${this.name}, i am a professor.. `); 
+//     }
+// }
+// human.work()
+
+
+// let objName = {
+//     name:"Kridav"
+// }
+
+// const human = {
+//     name:"aarjav",
+//     hobby:"cricket",
+//     work(myWork){
+//        console.log(`hello i am ${this.name}, i am a ${myWork}.. `); 
+//     }
+// }
+// // human.work()
+// human.work.call(objName,"cricket")
+
+// ---------------
+
+// let objName = {
+//     name:"Kridav"
+// }
+// const human = {
+//     name:"aarjav",
+//     hobby:"cricket",
+//     work(...myWork){
+//        console.log(`hello i am ${this.name}, i am a ${myWork}.. `); 
+//     }
+// }
+// // human.work()
+// human.work.apply(objName,["cricket"])
+
+
+// function addUp(){
+//         //Using arguments to capture the arbitrary number of inputs
+//     const args = Array.from(arguments); 
+//     console.log(args)
+//     this.x = args.reduce((prev, curr) => prev + curr, 0);
+//     console.log("this.x = ", this.x);
+// }
+
+// function driverFunc(){
+//     const obj = {
+//         inps: [1,2,3,4,5,6]
+//     }
+//     addUp.apply(obj, obj.inps);
+// }
+// driverFunc();
+
+// let objName = {
+//     name:"Kridav"
+// }
+// const human = {
+//     name:"aarjav",
+//     hobby:"cricket",
+//     work(...myWork){
+//        console.log(`hello i am ${this.name}, i am a ${myWork}.. `); 
+//     }
+// }
+// // human.work()
+// // human.work.call(objName,"cricket")
+
+// let test = human.work.bind(objName,"cricket")
+// test()
