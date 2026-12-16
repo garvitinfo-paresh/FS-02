@@ -1139,7 +1139,6 @@
 // // human.work()
 // human.work.apply(objName,["cricket"])
 
-
 // function addUp(){
 //         //Using arguments to capture the arbitrary number of inputs
 //     const args = Array.from(arguments); 
